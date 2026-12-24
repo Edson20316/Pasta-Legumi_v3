@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pasta Legumi · Pâtes de légumineuses</title>
+  <meta name="description" content="Pasta Legumi, des pâtes de haricot rouge, de lentille corail et d'edamame. Les mêmes pâtes que d'habitude, mais faites de légumineuses.">
+  <meta name="theme-color" content="#F0EEE4">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/icone-180.png">
+  <link rel="manifest" href="images/app.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="Pasta Legumi">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wittgenstein:ital,wght@0,400..900;1,400..900&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="haut">
+
+  <div class="chargement" aria-hidden="true">
+    <img class="chargement__logo chargement__logo--clair" src="images/logo-clair-grand.webp" alt="" width="960" height="565">
+    <img class="chargement__logo chargement__logo--plein" src="images/logo-clair-grand.webp" alt="" width="960" height="565">
+  </div>
+
+  <svg width="0" height="0" class="reserve" aria-hidden="true">
+    <symbol id="pate-farfalle" viewBox="-.5 -.5 14.75 11.54"><path d="M6.65 5.03C5.51 3.41 4.56.56 2.47 0 1.46.12 1.11.44 1.42.94c.32.51.23.89-.28 1.14-.51.26-.54.6-.09 1.05.44.44.37.79-.19 1.04-.57.26-.64.6-.19 1.05.44.44.38.82-.19 1.14-.56.31-.63.63-.19.95.44.31.47.85.09 1.61 2.09 0 4.37-.57 6.17-2.47M6.93 5.03c1.81-.86 3.13-2.57 5.22-2.66 1.27.31 1.62.73 1.05 1.23-.57.51-.54.92.09 1.24.63.31.6.63-.09.95-.7.31-.79.69-.29 1.14.51.44.38.72-.38.85-.76.13-1.01.44-.76.95.26.51 0 1.11-.76 1.8-1.52-.47-2.65-2.56-4.08-4.08M4.75 4.74c.76.76 1.99 1.3 3.7 1.62M5.89 6.74c.76-.57 1.52-1.18 2.28-1.81"/></symbol>
+    <symbol id="pate-ravioli" viewBox="-.5 -.5 12.13 12.13"><path d="M4.03 .23L4.22 .12L4.40 .03L4.57 0L4.70 .03L4.81 .13L4.90 .29L4.98 .50L5.04 .71L5.12 .92L5.20 1.08L5.31 1.18L5.45 1.21L5.62 1.18L5.80 1.09L5.99 .97L6.18 .86L6.37 .77L6.53 .73L6.67 .77L6.78 .87L6.87 1.03L6.94 1.23L7.01 1.45L7.08 1.66L7.17 1.82L7.28 1.92L7.42 1.95L7.58 1.92L7.76 1.83L7.96 1.71L8.15 1.60L8.33 1.51L8.50 1.47L8.63 1.51L8.75 1.61L8.83 1.77L8.91 1.98L8.97 2.19L9.05 2.40L9.13 2.56L9.25 2.66L9.38 2.69L9.55 2.66L9.73 2.57L9.92 2.45L10.12 2.34L10.30 2.25L10.49 2.23L10.67 2.31L10.79 2.47L10.84 2.68L10.81 2.91L10.74 3.12L10.64 3.30L10.55 3.43L10.52 3.53L10.54 3.62L10.63 3.72L10.75 3.85L10.88 4.03L11.00 4.22L11.09 4.40L11.12 4.57L11.09 4.70L10.99 4.81L10.83 4.90L10.62 4.98L10.41 5.04L10.20 5.12L10.04 5.20L9.94 5.31L9.90 5.45L9.94 5.62L10.03 5.80L10.14 5.99L10.26 6.18L10.35 6.37L10.38 6.53L10.35 6.67L10.25 6.78L10.09 6.87L9.88 6.94L9.66 7.01L9.46 7.08L9.30 7.17L9.20 7.28L9.16 7.42L9.20 7.58L9.29 7.76L9.40 7.96L9.52 8.15L9.61 8.33L9.64 8.50L9.61 8.63L9.51 8.75L9.35 8.83L9.14 8.91L8.92 8.97L8.72 9.05L8.56 9.13L8.46 9.25L8.42 9.38L8.46 9.55L8.55 9.73L8.66 9.92L8.78 10.12L8.87 10.30L8.89 10.49L8.81 10.67L8.65 10.79L8.44 10.84L8.21 10.81L8.00 10.74L7.82 10.64L7.68 10.55L7.58 10.52L7.50 10.54L7.40 10.63L7.27 10.75L7.09 10.88L6.90 11.00L6.72 11.09L6.55 11.12L6.42 11.09L6.30 10.99L6.22 10.83L6.14 10.62L6.08 10.41L6.00 10.20L5.91 10.04L5.80 9.94L5.67 9.90L5.50 9.94L5.32 10.03L5.13 10.14L4.93 10.26L4.75 10.35L4.59 10.38L4.45 10.35L4.34 10.25L4.25 10.09L4.18 9.88L4.11 9.66L4.04 9.46L3.95 9.30L3.84 9.20L3.70 9.16L3.54 9.20L3.36 9.29L3.16 9.40L2.97 9.52L2.79 9.61L2.62 9.64L2.48 9.61L2.37 9.51L2.29 9.35L2.21 9.14L2.15 8.92L2.07 8.72L1.98 8.56L1.87 8.46L1.74 8.42L1.57 8.46L1.39 8.55L1.20 8.66L1.00 8.78L.82 8.87L.63 8.89L.45 8.81L.33 8.65L.28 8.44L.31 8.21L.38 8.00L.48 7.82L.56 7.68L.60 7.58L.58 7.50L.49 7.40L.37 7.27L.23 7.09L.12 6.90L.03 6.72L0 6.55L.03 6.42L.13 6.30L.29 6.22L.50 6.14L.71 6.08L.92 6.00L1.08 5.91L1.18 5.80L1.21 5.67L1.18 5.50L1.09 5.32L.97 5.13L.86 4.93L.77 4.75L.73 4.59L.77 4.45L.87 4.34L1.03 4.25L1.23 4.18L1.45 4.11L1.66 4.04L1.82 3.95L1.92 3.84L1.95 3.70L1.92 3.54L1.83 3.36L1.71 3.16L1.60 2.97L1.51 2.79L1.47 2.62L1.51 2.48L1.61 2.37L1.77 2.29L1.98 2.21L2.19 2.15L2.40 2.07L2.56 1.98L2.66 1.87L2.69 1.74L2.66 1.57L2.57 1.39L2.45 1.20L2.34 1.00L2.25 .82L2.23 .63L2.31 .45L2.47 .33L2.68 .28L2.91 .31L3.12 .38L3.30 .48L3.43 .56L3.53 .60L3.62 .58L3.72 .49L3.85 .37L4.03 .23ZM 4.34 2.87L8.25 4.34L6.78 8.25L2.87 6.78L4.34 2.87 Z"/></symbol>
+    <symbol id="pate-fusilli" viewBox="-.5 -.5 18.8 12.7"><path d="M2.39 1.61L2.50 1.76L2.60 1.92L2.70 2.08L2.79 2.25L2.87 2.41L2.95 2.58L3.02 2.75L3.10 2.93L3.16 3.10L3.23 3.27L3.29 3.44L3.35 3.61L3.40 3.77L3.46 3.93L3.51 4.09L3.56 4.23L3.61 4.38M4.32 6.76L4.15 6.88L3.95 6.94L3.75 6.96L3.55 6.92L3.38 6.88L3.20 6.81L3.02 6.73L2.86 6.63L2.70 6.52L2.56 6.40L2.42 6.27L2.30 6.13L2.18 5.98L2.08 5.83L1.97 5.67L1.88 5.51L1.79 5.35L1.71 5.18L1.63 5.01L1.55 4.84L1.48 4.66L1.41 4.49L1.35 4.32L1.29 4.15L1.23 3.98L1.17 3.82L1.12 3.66L1.07 3.50L1.02 3.35L.97 3.21L.92 3.08L.88 2.95L.83 2.83L.79 2.73L.75 2.63L.72 2.54L.68 2.47L.65 2.40L.63 2.35L.61 2.30L.59 2.26L.58 2.23L.56 2.20L.53 2.16L.35 2.07L.19 1.94L.08 1.77L.01 1.57L0 1.37L.03 1.17L.12 .98L.26 .83L.43 .71L.62 .65L.83 .63L1.03 .67L1.20 .71L1.38 .78L1.55 .86L1.72 .96L1.87 1.07L2.02 1.19L2.15 1.32M7.52 9.00L7.32 9.14L7.09 9.21L6.85 9.23L6.61 9.18L6.38 9.12L6.13 9.02L5.90 8.90L5.68 8.75L5.48 8.58L5.30 8.39L5.13 8.19L4.97 7.98L4.83 7.76L4.69 7.53L4.57 7.30L4.45 7.05L4.34 6.80L4.24 6.54L4.14 6.28L4.05 6.02L3.96 5.75L3.88 5.48L3.80 5.21L3.73 4.95L3.66 4.69L3.59 4.43L3.52 4.17L3.45 3.93L3.39 3.69L3.32 3.46L3.26 3.24L3.20 3.04L3.14 2.85L3.08 2.67L3.02 2.51L2.97 2.37L2.92 2.25L2.87 2.14L2.82 2.06L2.79 1.98L2.76 1.93L2.73 1.88L2.71 1.84L2.66 1.80L2.45 1.69L2.26 1.53L2.13 1.33L2.05 1.10L2.04 .86L2.08 .62L2.19 .41L2.35 .22L2.55 .09L2.78 .01L3.02 0L3.25 .04L3.49 .10L3.73 .20L3.96 .33L4.18 .48L4.38 .65L4.57 .83L4.74 1.03M10.16 9.82L9.96 9.95L9.73 10.03L9.49 10.05L9.26 10.00L9.02 9.94L8.78 9.84L8.54 9.71L8.33 9.56L8.13 9.39L7.94 9.21L7.77 9.01L7.62 8.80L7.47 8.58L7.34 8.35L7.21 8.11L7.10 7.87L6.99 7.62L6.88 7.36L6.79 7.10L6.70 6.84L6.61 6.57L6.53 6.30L6.45 6.03L6.37 5.77L6.30 5.50L6.23 5.24L6.16 4.99L6.10 4.74L6.03 4.51L5.97 4.28L5.90 4.06L5.84 3.86L5.78 3.67L5.72 3.49L5.67 3.33L5.61 3.19L5.56 3.07L5.51 2.96L5.47 2.87L5.43 2.80L5.40 2.74L5.38 2.70L5.35 2.66L5.31 2.61L5.09 2.51L4.91 2.35L4.77 2.15L4.70 1.92L4.68 1.68L4.73 1.44L4.83 1.22L4.99 1.04L5.19 .91L5.42 .83L5.66 .81L5.90 .86L6.13 .92L6.38 1.02L6.61 1.15L6.83 1.30L7.03 1.47L7.21 1.65L7.38 1.85M12.81 10.64L12.61 10.77L12.38 10.85L12.14 10.87L11.90 10.82L11.67 10.76L11.42 10.66L11.19 10.53L10.97 10.38L10.77 10.21L10.59 10.03L10.42 9.83L10.26 9.62L10.12 9.40L9.98 9.17L9.86 8.93L9.74 8.69L9.63 8.44L9.53 8.18L9.43 7.92L9.34 7.65L9.25 7.39L9.17 7.12L9.09 6.85L9.02 6.58L8.94 6.32L8.87 6.06L8.81 5.81L8.74 5.56L8.68 5.32L8.61 5.10L8.55 4.88L8.49 4.67L8.43 4.48L8.37 4.31L8.31 4.15L8.26 4.01L8.20 3.88L8.16 3.78L8.11 3.69L8.08 3.62L8.05 3.56L8.02 3.51L8.00 3.47L7.95 3.43L7.74 3.32L7.55 3.17L7.42 2.97L7.34 2.74L7.32 2.50L7.37 2.26L7.48 2.04L7.64 1.86L7.84 1.73L8.06 1.65L8.30 1.63L8.54 1.68L8.78 1.74L9.02 1.84L9.25 1.97L9.47 2.12L9.67 2.29L9.85 2.47L10.02 2.67M14.28 7.51L14.35 7.75L14.41 7.99L14.47 8.22L14.54 8.44L14.60 8.64L14.66 8.83L14.72 9.01L14.77 9.17L14.83 9.31L14.88 9.43L14.93 9.54L14.97 9.62L15.01 9.70L15.04 9.75L15.07 9.80L15.09 9.84L15.13 9.88L15.35 9.99M15.67 10.35L15.75 10.58L15.76 10.82L15.72 11.06L15.61 11.27L15.45 11.45L15.25 11.59L15.02 11.67L14.78 11.68L14.54 11.64L14.31 11.58L14.06 11.48L13.83 11.35L13.62 11.20L13.41 11.03L13.23 10.85L13.06 10.65L12.90 10.44L12.76 10.22L12.63 9.99L12.50 9.75L12.38 9.50L12.28 9.25L12.17 9.00L12.08 8.74L11.98 8.47L11.90 8.20L11.81 7.94L11.74 7.67L11.66 7.40L11.59 7.14L11.52 6.88L11.45 6.63L11.38 6.38L11.32 6.14L11.26 5.91L11.19 5.70L11.13 5.49L11.07 5.30L11.01 5.13L10.95 4.97L10.90 4.83L10.85 4.70L10.80 4.60L10.76 4.51L10.72 4.44L10.69 4.38L10.66 4.33L10.64 4.29L10.60 4.25L10.38 4.14L10.20 3.98L10.06 3.78L9.98 3.55L9.97 3.31L10.01 3.08L10.12 2.86L10.28 2.68L10.48 2.54L10.71 2.46L10.95 2.45L11.19 2.50L11.42 2.56L11.67 2.66L11.90 2.78L12.11 2.93L12.31 3.10L12.50 3.29L12.67 3.49L12.83 3.70L12.97 3.92L13.10 4.15L13.23 4.38L13.35 4.63L13.45 4.88M14.25 4.76L14.42 4.80L14.60 4.87L14.78 4.95L14.94 5.05L15.10 5.16L15.24 5.28L15.37 5.41L15.50 5.55L15.61 5.70L15.72 5.85L15.82 6.01L15.92 6.17L16.01 6.33L16.09 6.50L16.17 6.67L16.25 6.84L16.32 7.02L16.38 7.19L16.45 7.36L16.51 7.53L16.57 7.70L16.63 7.86L16.68 8.02L16.73 8.18L16.78 8.32L16.83 8.47L16.88 8.60L16.92 8.73L16.97 8.85L17.01 8.95L17.05 9.05L17.08 9.14L17.11 9.21L17.14 9.28L17.17 9.33L17.19 9.38L17.21 9.42L17.22 9.45L17.24 9.48L17.27 9.52L17.45 9.61L17.61 9.74L17.72 9.91L17.79 10.10L17.80 10.31L17.76 10.51L17.67 10.70L17.54 10.85L17.37 10.97L17.18 11.03L16.97 11.05L16.77 11.01L16.60 10.97L16.42 10.90L16.24 10.82L16.08 10.72L15.92 10.61L15.78 10.49L15.65 10.36L15.52 10.22L15.40 10.07L15.30 9.92L15.20 9.76L15.10 9.60L15.01 9.43L14.93 9.27L14.85 9.10L14.77 8.93L14.70 8.75L14.63 8.58L14.57 8.41L14.51 8.24L14.45 8.07L14.39 7.91L14.34 7.75L14.29 7.59L14.24 7.45L14.19 7.30L14.14 7.17L14.10 7.04L14.05 6.92L14.01 6.82L13.97 6.72L13.94 6.63L13.90 6.56L13.87 6.49L13.85 6.44L13.83 6.39L13.81 6.35L13.80 6.32L13.78 6.29L13.75 6.25L13.57 6.16L13.41 6.03L13.30 5.86L13.23 5.66L13.22 5.46L13.25 5.26L13.34 5.07L13.48 4.92L13.65 4.80L13.84 4.74L14.05 4.72L14.25 4.76 Z"/></symbol>
+  </svg>
+
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="entete__barre">
+      <a class="entete__logo" href="#haut">
+        <img src="images/logo.webp" alt="Pasta Legumi, retour à l'accueil" width="400" height="235">
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+        <span class="burger__trait"></span>
+        <span class="burger__trait"></span>
+        <span class="burger__trait"></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul class="menu__liste">
+          <li><a class="menu__lien menu__lien--lentille" href="#marque"><img src="images/menu-lentille.webp" alt="" width="264" height="176"><span>La marque</span></a></li>
+          <li><a class="menu__lien menu__lien--haricot" href="#gamme"><img src="images/menu-haricot.webp" alt="" width="264" height="176"><span>La gamme</span></a></li>
+          <li><a class="menu__lien menu__lien--edamame" href="#recettes"><img src="images/menu-edamame.webp" alt="" width="264" height="176"><span>Recette</span></a></li>
+          <li><a class="menu__lien menu__lien--poischiche" href="#trouver"><img src="images/menu-poischiche.webp" alt="" width="264" height="176"><span>Nous trouver</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="rayures" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenu">
+
+    <section class="accueil" aria-label="La gamme Pasta Legumi">
+      <div class="accueil__cadre">
+        <img src="images/gamme.webp"
+             srcset="images/gamme-petit.webp 1200w, images/gamme.webp 2640w"
+             sizes="(min-width: 1024px) 75vw, 84vw"
+             alt="Les trois boîtes Pasta Legumi côte à côte : Farfalle au haricot rouge, Ravioli à la lentille corail et Fusilli à l'edamame"
+             width="2640" height="1760" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="marque" id="marque" aria-labelledby="titre-marque">
+      <div class="marque__grille">
+        <div class="carte carte--feuille intro">
+          <h1 class="intro__titre" id="titre-marque">Pâtes de légumineuses</h1>
+          <p>Les mêmes pâtes que d'habitude,<br>mais faites de légumineuses.</p>
+        </div>
+
+        <ul class="carte bienfaits">
+          <li class="bienfait bienfait--haricot">Sans<br>Gluten</li>
+          <li class="bienfait bienfait--lentille"><span class="bienfait__chiffre">2x</span> <span class="bienfait__detail">Plus de<br>protéines</span></li>
+          <li class="bienfait bienfait--edamame">Riche<br>en fibres</li>
+        </ul>
+
+        <ul class="carte carte--feuille valeurs">
+          <li><img src="images/tampon-farfalle.webp" alt="" width="240" height="240">Coloré</li>
+          <li><img src="images/tampon-ravioli.webp" alt="" width="240" height="240">Simple</li>
+          <li><img src="images/tampon-fusilli.webp" alt="" width="240" height="240">Gourmand</li>
+          <li><img src="images/tampon-conchiglie.webp" alt="" width="240" height="240">Quotidien</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="gamme" id="gamme" aria-labelledby="titre-gamme">
+      <h2 class="visuellement-cache" id="titre-gamme">La gamme</h2>
+
+      <article class="produit produit--farfalle">
+        <button class="photo" type="button" data-pates="farfalle" aria-label="Boîte de farfalle, vue de face. Clique pour la tourner">
+          <img class="photo__vue est-active" src="images/farfalle-face.webp" alt="Boîte de farfalle Pasta Legumi, vue de face" width="760" height="1204" loading="lazy" draggable="false">
+          <img class="photo__vue" src="images/farfalle-cote.webp" alt="" width="760" height="1204" loading="lazy" draggable="false">
+          <img class="photo__vue" src="images/farfalle-dos.webp" alt="" width="760" height="1204" loading="lazy" draggable="false">
+        </button>
+        <div class="fiche">
+          <h3 class="fiche__nom">Farfalle<br>Haricot rouge</h3>
+          <p class="fiche__description">Des papillons au goût doux et légèrement fondant.</p>
+          <p class="fiche__bas"><span>500 g · 10 min</span> <strong class="fiche__prix">5,49 €</strong></p>
+        </div>
+      </article>
+
+      <article class="produit produit--ravioli">
+        <button class="photo" type="button" data-pates="ravioli" aria-label="Boîte de ravioli, vue de face. Clique pour la tourner">
+          <img class="photo__vue est-active" src="images/ravioli-face.webp" alt="Boîte de ravioli Pasta Legumi, vue de face" width="760" height="1204" loading="lazy" draggable="false">
+          <img class="photo__vue" src="images/ravioli-cote.webp" alt="" width="760" height="1204" loading="lazy" draggable="false">
+          <img class="photo__vue" src="images/ravioli-dos.webp" alt="" width="760" height="1204" loading="lazy" draggable="false">
+        </button>
+        <div class="fiche">
+          <h3 class="fiche__nom">Ravioli<br>Lentille corail</h3>
+          <p class="fiche__description">Tendres et délicats, prêts en un clin d’œil.</p>
+          <p class="fiche__bas"><span>500 g · 4 min</span> <strong class="fiche__prix">6,49 €</strong></p>
+        </div>
+      </article>
+
+      <article class="produit produit--fusilli">
+        <button class="photo" type="button" data-pates="fusilli" aria-label="Boîte de fusilli, vue de face. Clique pour la tourner">
+          <img class="photo__vue est-active" src="images/fusilli-face.webp" alt="Boîte de fusilli Pasta Legumi, vue de face" width="760" height="1204" loading="lazy" draggable="false">
+          <img class="photo__vue" src="images/fusilli-cote.webp" alt="" width="760" height="1204" loading="lazy" draggable="false">
+          <img class="photo__vue" src="images/fusilli-dos.webp" alt="" width="760" height="1204" loading="lazy" draggable="false">
+        </button>
+        <div class="fiche">
+          <h3 class="fiche__nom">Fusilli<br>Edamame</h3>
+          <p class="fiche__description">Des spirales vertes qui accrochent toutes les sauces.</p>
+          <p class="fiche__bas"><span>500 g · 9 min</span> <strong class="fiche__prix">5,49 €</strong></p>
+        </div>
+      </article>
+
+    </section>
+
+    <div class="rayures" aria-hidden="true"></div>
+
+    <section class="recettes" id="recettes" aria-labelledby="titre-recettes">
+      <h2 class="visuellement-cache" id="titre-recettes">Les recettes</h2>
+      <div class="recettes__piste">
+
+        <article class="recette recette--farfalle" id="recette-farfalle">
+          <p class="recette__surtitre">La recette du soir</p>
+          <h3 class="recette__titre">Farfalle Rosso</h3>
+          <div class="recette__contenu">
+            <div class="recette__texte">
+              <h4>Ingrédients</h4>
+              <ul class="ingredients">
+                <li>200 g de farfalle.</li>
+                <li>200 g de tomates cerises.</li>
+                <li>1 gousse d’ail.</li>
+                <li>60 g de feta.</li>
+                <li>Basilic, huile d’olive.</li>
+              </ul>
+              <h4>Étapes</h4>
+              <ol class="etapes">
+                <li>Fais revenir l’ail et les tomates 8 min dans l’huile d’olive.</li>
+                <li>Cuis les farfalle 10 min, garde une petite louche d’eau.</li>
+                <li>Mélange le tout avec l’eau de cuisson.</li>
+                <li>Émiette la feta, ajoute le basilic. À table !</li>
+              </ol>
+            </div>
+            <img class="recette__boite" src="images/farfalle-boite.webp" alt="" width="520" height="823" loading="lazy">
+          </div>
+        </article>
+
+        <article class="recette recette--ravioli" id="recette-ravioli">
+          <p class="recette__surtitre">La recette du soir</p>
+          <h3 class="recette__titre">Ravioli sauge - citron</h3>
+          <div class="recette__contenu">
+            <div class="recette__texte">
+              <h4>Ingrédients</h4>
+              <ul class="ingredients">
+                <li>250 g de ravioli.</li>
+                <li>30 g de beurre.</li>
+                <li>8 feuilles de sauge.</li>
+                <li>1 demi-citron.</li>
+                <li>Parmesan, poivre.</li>
+              </ul>
+              <h4>Étapes</h4>
+              <ol class="etapes">
+                <li>Fais fondre le beurre avec la sauge jusqu’à ce qu’il mousse.</li>
+                <li>Cuis les ravioli 4 min, sors-les à l’écumoire.</li>
+                <li>Roule-les dans le beurre avec un filet de citron.</li>
+                <li>Parmesan, poivre et c’est prêt !</li>
+              </ol>
+            </div>
+            <img class="recette__boite" src="images/ravioli-boite.webp" alt="" width="520" height="823" loading="lazy">
+          </div>
+        </article>
+
+        <article class="recette recette--fusilli" id="recette-fusilli">
+          <p class="recette__surtitre">La recette du soir</p>
+          <h3 class="recette__titre">Fusilli Pesto</h3>
+          <div class="recette__contenu">
+            <div class="recette__texte">
+              <h4>Ingrédients</h4>
+              <ul class="ingredients">
+                <li>200 g de fusilli.</li>
+                <li>3 cuillères à soupe de pesto.</li>
+                <li>100 g de petits pois.</li>
+                <li>1 demi-citron.</li>
+                <li>Roquette, amandes.</li>
+              </ul>
+              <h4>Étapes</h4>
+              <ol class="etapes">
+                <li>Cuis les fusilli 9 min, ajoute les petits pois 3 min avant la fin.</li>
+                <li>Égoutte, garde une petite louche d’eau.</li>
+                <li>Mélange avec le pesto, l’eau et le citron.</li>
+                <li>Ajoute la roquette et les amandes. À table !</li>
+              </ol>
+            </div>
+            <img class="recette__boite" src="images/fusilli-boite.webp" alt="" width="520" height="823" loading="lazy">
+          </div>
+        </article>
+
+      </div>
+      <div class="recettes__reperes">
+        <button class="recettes__repere est-active" type="button" aria-label="Voir la recette Farfalle Rosso"><svg class="pate" aria-hidden="true"><use href="#pate-farfalle"/></svg></button>
+        <button class="recettes__repere" type="button" aria-label="Voir la recette Ravioli sauge - citron"><svg class="pate" aria-hidden="true"><use href="#pate-ravioli"/></svg></button>
+        <button class="recettes__repere" type="button" aria-label="Voir la recette Fusilli Pesto"><svg class="pate" aria-hidden="true"><use href="#pate-fusilli"/></svg></button>
+      </div>
+    </section>
+
+    <div class="rayures" aria-hidden="true"></div>
+
+    <section class="trouver" id="trouver">
+      <h2 class="trouver__entete">
+        <button class="trouver__bouton" type="button" aria-expanded="false" aria-controls="trouver-panneau">
+          <span>Où nous trouver</span>
+          <svg class="trouver__icone" viewBox="0 0 20 20" aria-hidden="true">
+            <path class="trouver__fleche" d="M10 3v14M4 11l6 6 6-6"/>
+            <path class="trouver__croix" d="M4 4l12 12M16 4L4 16"/>
+          </svg>
+        </button>
+      </h2>
+      <div class="trouver__panneau" id="trouver-panneau">
+        <div class="trouver__repli">
+          <div class="trouver__contenu">
+            <p class="trouver__accroche">Au rayon pâtes. Pas au rayon diététique.</p>
+            <p>En grande surface et en magasin bio, près de chez toi.</p>
+            <div class="trouver__bas">
+              <a class="bouton" href="https://www.google.com/maps/search/magasin+bio" target="_blank" rel="noopener">Nous trouver</a>
+              <img class="trouver__tampon" src="images/tampon-ravioli.webp" alt="" width="240" height="240" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied" id="pied">
+    <div class="pied__contenu">
+      <div class="pied__marque">
+        <a href="#haut"><img class="pied__logo" src="images/logo-clair.webp" alt="Pasta Legumi, retour en haut" width="400" height="235" loading="lazy"></a>
+        <p>Changer d'assiette, pas d'habitudes.</p>
+      </div>
+      <ul class="pied__reseaux">
+        <li><a href="#pied" aria-label="Instagram"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M34 4H14A10 10 0 0 0 4 14v20a10 10 0 0 0 10 10h20a10 10 0 0 0 10-10V14A10 10 0 0 0 34 4zM32 22.7a8 8 0 1 1-6.7-6.7 8 8 0 0 1 6.7 6.7zM35 13h.02"/></svg></a></li>
+        <li><a href="#pied" aria-label="LinkedIn"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M32 16a12 12 0 0 1 12 12v14h-8V28a4 4 0 0 0-8 0v14h-8V28a12 12 0 0 1 12-12zM12 18H4v24h8zM8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg></a></li>
+        <li><a href="#pied" aria-label="Facebook"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M36 4h-6a10 10 0 0 0-10 10v6h-6v8h6v16h8V28h6l2-8h-8v-6a2 2 0 0 1 2-2h6z"/></svg></a></li>
+        <li><a href="#pied" aria-label="Twitter"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M46 6a21.8 21.8 0 0 1-6.28 3.06A8.96 8.96 0 0 0 24 15.06v2A21.32 21.32 0 0 1 6 8s-8 18 10 26a23.28 23.28 0 0 1-14 4c18 10 40 0 40-23a9 9 0 0 0-.16-1.66A15.44 15.44 0 0 0 46 6z"/></svg></a></li>
+      </ul>
+      <div class="pied__infos">
+        <h2 class="pied__titre">Informations</h2>
+        <ul>
+          <li><a href="#pied">Mentions légales</a></li>
+          <li><a href="#pied">CGV</a></li>
+          <li><a href="#pied">Confidentialité</a></li>
+          <li><a href="#pied">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rayures" aria-hidden="true"></div>
+  </footer>
+
+  <a class="remonter" href="#haut" aria-label="Remonter en haut de la page">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3M4 9l6-6 6 6"/></svg>
+  </a>
+
+</body>
+</html>
